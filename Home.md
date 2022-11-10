@@ -16,7 +16,7 @@ Our IP range: 10.0.16.10 | please use the .10 - 29 range
 | DHCP2  | Content Cell  | Content Cell  |
 | MGMT1  | 172.16.1.14  | Content Cell  |
 | MGMT2  | Content Cell  | Content Cell  |
-| W1  | 170.16.1.12  | Content Cell  |
+| W1  | 170.16.1.100  | Content Cell  |
 | W2  | Content Cell  | Content Cell  |
 | DFS1  | Content Cell  | Content Cell  |
 | DFS2  | Content Cell  | Content Cell  |
