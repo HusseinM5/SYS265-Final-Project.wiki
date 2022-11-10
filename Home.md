@@ -9,7 +9,7 @@ Our IP range: 10.0.16.10 | please use the .10 - 29 range
 
 | VMName  | LAN IP | Description |
 | --- | --- | --- |
-| FW1  | 172.16.1.10 | pfsense: atp   pass: Passw0rd! |
+| FW1  | 172.16.1.10 | pfsense: Passw0rd! |
 | DC1  | Content Cell  | Content Cell  |
 | DC2  | Content Cell  | Content Cell  |
 | DHCP1  | Content Cell  | Content Cell  |
