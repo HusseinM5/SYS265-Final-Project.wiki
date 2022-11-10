@@ -7,7 +7,7 @@ Our IP range: 10.0.17.10 | please use the .10 - 29 range
 
 | VMName  | LAN IP | Description |
 | --- | --- | --- |
-| FW1  | Content Cell  | Content Cell  |
+| FW1  | 172.16.1.10 | Content Cell  |
 | DC1  | Content Cell  | Content Cell  |
 | DC2  | Content Cell  | Content Cell  |
 | DHCP1  | Content Cell  | Content Cell  |
