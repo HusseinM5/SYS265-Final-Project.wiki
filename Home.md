@@ -9,7 +9,7 @@
 | DC2  | Content Cell  | Content Cell  |
 | DHCP1  | Content Cell  | Content Cell  |
 | DHCP2  | Content Cell  | Content Cell  |
-| MGMT1  | Content Cell  | Content Cell  |
+| MGMT1  | 172.16.1.14  | Content Cell  |
 | MGMT2  | Content Cell  | Content Cell  |
 | W1  | Content Cell  | Content Cell  |
 | W2  | Content Cell  | Content Cell  |
