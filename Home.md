@@ -12,8 +12,8 @@ There will have to be Server core vms doing multiple things dc1 + dfs2 &
 | VMName  | LAN IP | Description |
 | --- | --- | --- |
 | [fw-apt](https://github.com/HusseinM5/SYS265-Final-Project/wiki/fw-apt)   | 172.16.1.10 | pfsense Firewall|
-| [dc1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2)-DFS-apt 1  | 172.16.1.11  | Server Core Domain Controller + Server Core File Server |
-| DC2-DFS2-apt   | 172.16.1.12  | Server Core Domain Controller + Server Core File Server|
+| [dc1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2)--DFS-apt 1  | 172.16.1.11  | Server Core Domain Controller + Server Core File Server |
+| [dc2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2)--DFS2-apt   | 172.16.1.12  | Server Core Domain Controller + Server Core File Server|
 | MGMT1-apt  | 172.16.1.13  | Server GUI Domain Administration |
 | MGMT2-apt   | 172.16.1.14  | Ubuntu Ansible Controller |
 | DHCP1-apt   | Content Cell  | Ubuntu DHCP |
