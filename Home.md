@@ -11,13 +11,13 @@ There will have to be Server core vms doing multiple things dc1 + dfs2 &
 
 | VMName  | LAN IP | Description |
 | --- | --- | --- |
-| FW1  | 172.16.1.10 | pfsense passwd: our default pass |
-| DC1-DFS1  | 172.16.1.11  | Content Cell  |
-| DC2-DFS2  | 172.16.1.12  | Content Cell  |
-| MGMT1  | 172.16.1.13  | Content Cell  |
-| MGMT2  | 172.16.1.14  | Content Cell  |
-| DHCP1  | Content Cell  | Content Cell  |
-| DHCP2  | Content Cell  | Content Cell  |
-| W1  | 172.16.1.20 | Content Cell  |
-| W2-UTIL  | 172.16.1.21  | Content Cell  |
-| DOCKER  | Content Cell  | Content Cell  |
+| FW1  | 172.16.1.10 | pfsense Firewall|
+| DC1-DFS1  | 172.16.1.11  | Server Core Domain Controller + Server Core File Server |
+| DC2-DFS2  | 172.16.1.12  | Server Core Domain Controller + Server Core File Server|
+| MGMT1  | 172.16.1.13  | Server GUI Domain Administration |
+| MGMT2  | 172.16.1.14  | Ubuntu Ansible Controller |
+| DHCP1  | Content Cell  | Ubuntu DHCP |
+| DHCP2  | Content Cell  | Ubuntu DHCP |
+| W1  | 172.16.1.20 | Windows workstation  |
+| W2-UTIL  | 172.16.1.21  | CentOS Workstation + Application Server  |
+| DOCKER  | Content Cell  | Ubuntu Docker Server |
