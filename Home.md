@@ -14,11 +14,10 @@ There will have to be Server core vms doing multiple things dc1 + dfs2 &
 | FW1  | 172.16.1.10 | pfsense passwd: our default pass |
 | DC1-DFS1  | 172.16.1.11  | Content Cell  |
 | DC2-DFS2  | 172.16.1.12  | Content Cell  |
+| MGMT1  | 172.16.1.13  | Content Cell  |
+| MGMT2  | 172.16.1.14  | Content Cell  |
 | DHCP1  | Content Cell  | Content Cell  |
 | DHCP2  | Content Cell  | Content Cell  |
-| MGMT1  | 172.16.1.14  | Content Cell  |
-| MGMT2  | Content Cell  | Content Cell  |
-| W1  | 172.16.1.100  | Content Cell  |
-| W2  | Content Cell  | Content Cell  |
-| UTIL  | Content Cell  | Content Cell  |
+| W1  | 172.16.1.20 | Content Cell  |
+| W2-UTIL  | 172.16.1.21  | Content Cell  |
 | DOCKER  | Content Cell  | Content Cell  |
