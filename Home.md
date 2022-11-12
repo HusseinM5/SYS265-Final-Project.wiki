@@ -21,3 +21,7 @@ There will have to be Server core vms doing multiple things dc1 + dfs2 &
 | W1  | 172.16.1.20 | Windows workstation  |
 | W2-UTIL  | 172.16.1.21  | CentOS Workstation + Application Server  |
 | DOCKER  | Content Cell  | Ubuntu Docker Server |
+
+## Requirements and Tests
+________________________________________
+
