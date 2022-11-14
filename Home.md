@@ -7,7 +7,7 @@ Our IP range (.10 - .29) range
 
 | VMName  | LAN IP | Description |
 | --- | --- | --- |
-| [FW](https://github.com/HusseinM5/SYS265-Final-Project/wiki/fw-apt)   | 172.16.1.10 | Pfsense Firewall |
+| [FW](https://github.com/HusseinM5/SYS265-Final-Project/wiki/FW)   | 172.16.1.10 | Pfsense Firewall |
 | [DC1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2) | 172.16.1.11  | Windows Server 2019 Server Core |
 | [DC2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2) | 172.16.1.12  | Windows Server 2019 Server Core |
 | [MGMT1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/mgmg1-apt-(Windows))  | 172.16.1.13  | Server GUI Domain Administration |
