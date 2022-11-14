@@ -41,3 +41,5 @@ Join the domain using `sconfig` then use the following commands to install and d
 
 > Install-ADDSForest -DomainName apt.local
 ```
+
+NOTE: Make sure to install the DNS Server on Both
