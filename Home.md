@@ -3,7 +3,7 @@
 ## Final Project VMs
 
 
-Our IP range (.10 - .29) range
+Our IP range: (.10 - .29)
 
 | VMName  | LAN IP | Description |
 | --- | --- | --- |
