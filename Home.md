@@ -20,8 +20,14 @@ Our IP range: (.10 - .29)
 | W2-UTIL   | 172.16.1.21  | CentOS Workstation + Application Server  |
 | DOCKER   | Content Cell  | Ubuntu Docker Server |
 
+## Milestones
 
 ## RVTM
+
+| Milestone | Description |
+| --- | --- |
+| [Milestone 1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/Milestone1) | Milestone Deliverables |
+
 
 | Requirement | Description | Test |
 | --- | --- | --- |
