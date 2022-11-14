@@ -3,24 +3,22 @@
 ## Final Project VMs
 
 
-Our IP range: 10.0.16.10 | please use the .10 - 29 range
-
-** Ali Ammendment we can use any  IP as we are on our own LAN **
-
-There will have to be Server core vms doing multiple things dc1 + dfs2 & 
+Our IP range (.10 - .29) range
 
 | VMName  | LAN IP | Description |
 | --- | --- | --- |
-| [fw-apt](https://github.com/HusseinM5/SYS265-Final-Project/wiki/fw-apt)   | 172.16.1.10 | pfsense Firewall|
-| [dc1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2)--DFS-apt | 172.16.1.11  | Server Core Domain Controller + Server Core File Server |
-| [dc2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2)--DFS2-apt   | 172.16.1.12  | Server Core Domain Controller + Server Core File Server|
-| [mgmt1-apt](https://github.com/HusseinM5/SYS265-Final-Project/wiki/mgmg1-apt-(Windows))  | 172.16.1.13  | Server GUI Domain Administration |
-| MGMT2-apt   | 172.16.1.14  | Ubuntu Ansible Controller |
-| DHCP1-apt   | Content Cell  | Ubuntu DHCP |
-| DHCP2-apt   | Content Cell  | Ubuntu DHCP |
-| W1-apt   | 172.16.1.20 | Windows workstation  |
-| W2-UTIL-apt   | 172.16.1.21  | CentOS Workstation + Application Server  |
-| DOCKER-apt   | Content Cell  | Ubuntu Docker Server |
+| [FW](https://github.com/HusseinM5/SYS265-Final-Project/wiki/fw-apt)   | 172.16.1.10 | Pfsense Firewall |
+| [DC1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2) | 172.16.1.11  | Windows Server 2019 Server Core |
+| [DC2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2) | 172.16.1.12  | Windows Server 2019 Server Core |
+| [MGMT1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/mgmg1-apt-(Windows))  | 172.16.1.13  | Server GUI Domain Administration |
+| MGMT2   | 172.16.1.14  | Ubuntu Ansible Controller |
+| DHCP1   | Content Cell  | Ubuntu DHCP |
+| DHCP2   | Content Cell  | Ubuntu DHCP |
+| DFS1    | Content Cell  | Windows Server 2019 Server Core |
+| DFS2   | Content Cell  | Windows Server 2019 Server Core |
+| W1  | 172.16.1.20 | Windows workstation  |
+| W2-UTIL   | 172.16.1.21  | CentOS Workstation + Application Server  |
+| DOCKER   | Content Cell  | Ubuntu Docker Server |
 
 ## Requirements and Tests
 ________________________________________
