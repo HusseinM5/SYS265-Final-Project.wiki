@@ -33,7 +33,8 @@ Network configuration can be done using `sconfig`.
 
 ### Configuring the Active Directory
 
-Use the following commands to install and deploy the Active Directory:
+
+Join the domain using `sconfig` then use the following commands to install and deploy the Active Directory:
 
 ```powershell
 > Install-WindowsFeature AD-Domain-Services -IncludeManagementTools
