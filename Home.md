@@ -22,11 +22,12 @@ Our IP range: (.10 - .29)
 
 ## Milestones
 
-## RVTM
-
 | Milestone | Description |
 | --- | --- |
 | [Milestone 1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/Milestone1) | Milestone Deliverables |
+
+
+## RVTM
 
 
 | Requirement | Description | Test |
