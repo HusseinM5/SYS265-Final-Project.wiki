@@ -52,7 +52,3 @@ sudo nano /etc/dhcp/dhcpd.conf
 
 * [Unbuntu DHCP setup](https://vitux.com/how-to-setup-dhcp-server-on-ubuntu/)
 * [Unbuntu DHCP Redundancy ](https://stevendiver.com/2020/02/21/isc-dhcp-failover-configuration/)
-
-https://vitux.com/how-to-setup-dhcp-server-on-ubuntu/
-
-https://stevendiver.com/2020/02/21/isc-dhcp-failover-configuration/
