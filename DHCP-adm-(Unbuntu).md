@@ -1,0 +1,57 @@
+# Basic Configuration
+
+On both machines add a new user called apt-adm and assign it a password and add it to the sudo users
+
+```
+adduser apt-adm
+
+usermod -aG sudo username
+```
+execute the following commands and if `sudo whoami` returns root you are set
+
+```
+su apt-adm
+
+sudo whoami
+```
+## Network Config
+
+run the following command and add the following config `172.16.1.15 `for dhcp1-apt `172.16.1.16` for dhcp2-apt
+
+```
+sudo nano /etc/netplan/00-installer-config.yaml
+```
+![image](https://user-images.githubusercontent.com/90061680/202548878-c2aa5e20-0e59-4ec5-97f0-0d28400ba19c.png)
+
+run the following commands to apply the new settings and check for success
+
+```
+netplan apply
+
+ip a
+```
+![image](https://user-images.githubusercontent.com/90061680/202549894-1855855d-5337-4d54-b3b5-b16567eedc6d.png)
+
+# DHCP redundancy configuration
+
+To begin configuring dhcp run the following on both servers
+```
+sudo apt get update
+sudo apt-get install isc-dhcp-server -y
+```
+Once you have installed dhcp access the following file and copy the following (the highlighted parts of the second screenshot are the only changes necessary for your redundant secondary server 
+
+```
+sudo nano /etc/dhcp/dhcpd.conf
+```
+
+![image](https://user-images.githubusercontent.com/90061680/202550474-1181f02a-4b9d-4d53-8bfe-07e83ebe4954.png)
+
+![image](https://user-images.githubusercontent.com/90061680/202550962-52e3a0cb-8272-4afb-93ca-0642cd342650.png)
+
+* [Unbuntu DHCP setup](https://vitux.com/how-to-setup-dhcp-server-on-ubuntu/)
+* [Unbuntu DHCP Redundancy ](https://stevendiver.com/2020/02/21/isc-dhcp-failover-configuration/)
+
+https://vitux.com/how-to-setup-dhcp-server-on-ubuntu/
+
+https://stevendiver.com/2020/02/21/isc-dhcp-failover-configuration/
