@@ -44,9 +44,10 @@ Once you have installed dhcp access the following file and copy the following (t
 ```
 sudo nano /etc/dhcp/dhcpd.conf
 ```
+* Primary DHCP server setup
+![image](https://user-images.githubusercontent.com/90061680/202552431-d8d119b4-5b15-45d7-a420-ac1dd528d7b9.png)
 
-![image](https://user-images.githubusercontent.com/90061680/202550474-1181f02a-4b9d-4d53-8bfe-07e83ebe4954.png)
-
+* Seondary DHCP server setup
 ![image](https://user-images.githubusercontent.com/90061680/202550962-52e3a0cb-8272-4afb-93ca-0642cd342650.png)
 
 * [Unbuntu DHCP setup](https://vitux.com/how-to-setup-dhcp-server-on-ubuntu/)
