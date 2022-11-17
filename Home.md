@@ -11,7 +11,7 @@ Our IP range: (.10 - .29)
 | [DC1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2) | 172.16.1.11  | Windows Server 2019 Server Core |
 | [DC2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/dc1-&-dc2) | 172.16.1.12  | Windows Server 2019 Server Core |
 | [MGMT1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/MGMT1)  | 172.16.1.13  | Server GUI Domain Administration |
-| MGMT2   | 172.16.1.14  | Ubuntu Ansible Controller |
+| [MGMT2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/MGMT2)   | 172.16.1.14  | Ubuntu Ansible Controller |
 | [DHCP1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/DHCP-adm) | 172.16.1.15  | Ubuntu DHCP |
 | [DHCP2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/DHCP-adm) | 172.16.1.16  | Ubuntu DHCP |
 | DFS1    | 172.16.1.11  | Windows Server 2019 Server Core |
