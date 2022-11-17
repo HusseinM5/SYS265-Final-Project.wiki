@@ -14,6 +14,18 @@ su apt-adm
 
 sudo whoami
 ```
+### set hostname
+
+run the following to set dhcp1-apt & dhcp2-apt to set the hostname then access `cloud.cfg `and change `preserve_hostname: `to `true`
+
+```
+hostnamectl set-dhcp1-apt(your new hostname)
+
+sudo vi /etc/cloud/cloud.cfg
+```
+![image](https://user-images.githubusercontent.com/90061680/202557341-eaeaa4bc-c33f-4f45-b3f5-2243110de48d.png)
+
+
 ## Network Config
 
 run the following command and add the following config `172.16.1.15 `for dhcp1-apt `172.16.1.16` for dhcp2-apt
