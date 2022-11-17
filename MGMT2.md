@@ -27,3 +27,12 @@ After that to apply the network configuration just run the below command:
 ```bash
 $ sudo netplan apply
 ```
+
+## System configuration
+
+Create a new user and set a password for it:
+
+```
+# useradd deployer
+# passwd deployer
+```
