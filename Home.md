@@ -17,7 +17,7 @@ Our IP range: (.10 - .29)
 | DFS1    | 172.16.1.11  | Windows Server 2019 Server Core |
 | DFS2   | 172.16.1.12  | Windows Server 2019 Server Core |
 | [W1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/W1-apt)  | 172.16.1.20 | Windows workstation  |
-| [W2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/w2-apt-(CentOS-box))-UTIL   | 172.16.1.21  | CentOS Workstation + Application Server  |
+| [W2-UTIL](https://github.com/HusseinM5/SYS265-Final-Project/wiki/w2-util-apt-(CentOS-box))  | 172.16.1.21  | CentOS Workstation + Application Server  |
 | DOCKER   | Content Cell  | Ubuntu Docker Server |
 
 ## Milestones
