@@ -25,3 +25,27 @@ To make sure it was joined successfully run this command:
 ```bash
 $ sudo realm list
 ```
+
+# Configure DHCP
+
+* Run the following command and edit your connection
+* Change IPv4 Configuration to `Automatic`
+* Then Remove your address
+```
+sudo nmtui
+```
+![image](https://user-images.githubusercontent.com/90061680/202554092-51bd64a6-1e3e-44ae-9bc4-d243732aaaf0.png)
+
+* press ok and go back to the manager and activate a connection, toggle it then exit nmtui
+
+* run the following command and check for an ip within the set range (.100 - .150 for us)
+```
+ip a
+```
+![image](https://user-images.githubusercontent.com/90061680/202554987-64d8b95f-6dd9-4d13-bf79-2751123e8fe3.png)
+
+
+
+
+
+
