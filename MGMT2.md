@@ -10,6 +10,8 @@ To set the hostname use the following command:
 ```bash
 $ sudo hostnamectl mgmt2-apt
 ```
+We also have to set `preserve_hostname` to `true` in `/etc/cloud/cloud.cfg`
+
 Start by using this command to edit the network configuration:
 
 ```bash
