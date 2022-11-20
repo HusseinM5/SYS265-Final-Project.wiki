@@ -14,6 +14,19 @@ su apt-adm
 
 sudo whoami
 ```
+
+Create a new user and set a password for it then you could add it to the sudoers group:
+
+```
+# useradd deployer
+# passwd deployer
+# usermod -aG sudo deployer
+```
+
+We also want to make the `deployer` user able to get run commands with root privileges without typing the password so all we had to do is to create a new file in `/etc/sudoers.d/ansible` as can be seen in the following screenshot:
+
+![image](https://user-images.githubusercontent.com/90108325/202822597-d8788fcc-452c-45ee-98e5-2a6f4735e0dd.png)
+
 ### set hostname
 
 run the following to set dhcp1-apt & dhcp2-apt to set the hostname then access `cloud.cfg `and change `preserve_hostname: `to `true`
