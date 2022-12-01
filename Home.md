@@ -26,6 +26,7 @@ Our IP range: (.10 - .29)
 | --- | --- |
 | [Milestone 1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/Milestone1) | Milestone Deliverables |
 | [Milestone 2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/Milestone2) | Milestone Deliverables |
+| [Milestone 3](https://github.com/HusseinM5/SYS265-Final-Project/wiki/Milestone3) | Milestone Deliverables (Final) |
 
 
 ## RVTM
