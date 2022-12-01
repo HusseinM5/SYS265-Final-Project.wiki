@@ -14,8 +14,8 @@ Our IP range: (.10 - .29)
 | [MGMT2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/MGMT2)   | 172.16.1.14  | Ubuntu Ansible Controller |
 | [DHCP1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/DHCP-adm-(Unbuntu)) | 172.16.1.15  | Ubuntu DHCP |
 | [DHCP2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/DHCP-adm-(Unbuntu)) | 172.16.1.16  | Ubuntu DHCP |
-| DFS1    | 172.16.1.11  | Windows Server 2019 Server Core |
-| DFS2   | 172.16.1.12  | Windows Server 2019 Server Core |
+| [DFS1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/MGMT1#dfs-config)    | 172.16.1.11  | Windows Server 2019 Server Core |
+| [DFS2](https://github.com/HusseinM5/SYS265-Final-Project/wiki/MGMT1#dfs-config)   | 172.16.1.12  | Windows Server 2019 Server Core |
 | [W1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/W1-apt)  | 172.16.1.20 | Windows workstation  |
 | [W2-UTIL](https://github.com/HusseinM5/SYS265-Final-Project/wiki/w2-util-apt-(CentOS-box))  | 172.16.1.21  | CentOS Workstation + Application Server  |
 | [DOCKER](https://github.com/HusseinM5/SYS265-Final-Project/wiki/DOCKER)   | 172.16.1.22  | Ubuntu Docker Server |
