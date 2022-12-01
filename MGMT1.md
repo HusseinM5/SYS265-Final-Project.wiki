@@ -29,6 +29,8 @@ Make sure to setup the lookup zones (both forward and reverse) on DC1 through DN
 
 * Once this is complete you have your DFS share
 
+![image](https://user-images.githubusercontent.com/90061680/205155842-c6c5ee90-ee21-4179-a092-4813f553240c.png)
+
 
 
 
