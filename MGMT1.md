@@ -12,6 +12,7 @@ This could be configured through Server Manager or `sconfig`. Make sure to join 
 - Install File Server Role on dc1-apt and dc2-apt
 - Install DFS Management Tools feature as a Remote Server Admin tool for file services on mgmt1-apt
 - Add DFS Replication server role to both dc1-apt and dc2-apt
+- Group Policy Mgmt
 
 
 ## Redundant AD
@@ -27,3 +28,7 @@ Make sure to setup the lookup zones (both forward and reverse) on DC1 through DN
 * Allow Replication & set the Primary Member to dc1-apt
 
 * Once this is complete you have your DFS share
+
+
+
+
