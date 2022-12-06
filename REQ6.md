@@ -23,3 +23,5 @@ In any linux system that is joined to the domain create a file called `linuxadmi
 Now we should be able to ssh to that machine, and elevate to root without a password:
 
 ![image](https://user-images.githubusercontent.com/90108325/204672317-de519f3a-2247-491e-a1ee-4e321fbd99ce.png)
+
+Test Video can be found [here](https://drive.google.com/file/d/1tCW4LA_SWOeLS0lpkw9HbKZPtNPvN7dd/view?usp=sharing)
