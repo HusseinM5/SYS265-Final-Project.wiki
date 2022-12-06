@@ -18,3 +18,7 @@ $ ansible-playbook -i inventory.txt roles/yum.yml
 To confirm it work go to `w2` (They are a CentOS hosts) and run ifconfig:
 
 ![image](https://user-images.githubusercontent.com/90108325/204677414-836eaa9b-b4bf-4cdb-82a5-a658eea1b574.png)
+
+# TEST
+
+Test Video can be found [here](https://drive.google.com/file/d/1tCW4LA_SWOeLS0lpkw9HbKZPtNPvN7dd/view?usp=sharing)
