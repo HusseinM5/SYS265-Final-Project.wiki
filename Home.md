@@ -51,7 +51,7 @@ Our IP range: (.10 - .29)
 
 ## Network Diagram
 
-![](https://github.com/HusseinM5/SYS265-Final-Project/blob/main/images/FinalDiagram.png)
+![](https://github.com/HusseinM5/SYS265-Final-Project/blob/main/images/FinalDiagramFinal.png)
 
 ### Order of Configuration & Assignments
 * fw1-apt
