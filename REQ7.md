@@ -11,3 +11,7 @@ $ sudo docker run -d -P training/webapp python app.py
 And if we curl the web application we should get this message:
 
 ![image](https://user-images.githubusercontent.com/90108325/205154231-ff601629-3a66-4099-8193-e1d576852097.png)
+
+# TEST
+
+Test Video can be found [here](https://drive.google.com/file/d/1tCW4LA_SWOeLS0lpkw9HbKZPtNPvN7dd/view?usp=sharing)
