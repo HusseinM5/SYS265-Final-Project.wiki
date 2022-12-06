@@ -19,6 +19,7 @@ Our IP range: (.10 - .29)
 | [W1](https://github.com/HusseinM5/SYS265-Final-Project/wiki/W1-apt)  | 172.16.1.20 | Windows workstation  |
 | [W2-UTIL](https://github.com/HusseinM5/SYS265-Final-Project/wiki/w2-util-apt-(CentOS-box))  | 172.16.1.21  | CentOS Workstation + Application Server  |
 | [DOCKER](https://github.com/HusseinM5/SYS265-Final-Project/wiki/DOCKER)   | 172.16.1.22  | Ubuntu Docker Server |
+| [W3](https://github.com/HusseinM5/SYS265-Final-Project/wiki/w3)   | 172.16.1.23  | Windows Server 2019 |
 
 ## Milestones
 
