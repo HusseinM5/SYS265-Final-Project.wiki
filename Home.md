@@ -64,5 +64,6 @@ Our IP range: (.10 - .29)
 * util-apt
 * dfs1, dfs2-apt
 * docker-apt
+* w3-apt
 
 
