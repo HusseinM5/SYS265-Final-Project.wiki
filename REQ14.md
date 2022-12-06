@@ -29,3 +29,7 @@ $ ansible-playbook -i inventory.txt roles/Domain_User.yml -u apt-adm@apt.local -
 Now we can confirm that this worked by checking `Server Manager` in `MGMT1`:
 
 ![image](https://user-images.githubusercontent.com/90108325/204705285-647dd178-7d11-468b-a1d9-fab84ae521f6.png)
+
+# TEST
+
+Test Video can be found [here](https://drive.google.com/file/d/1tCW4LA_SWOeLS0lpkw9HbKZPtNPvN7dd/view?usp=sharing)
