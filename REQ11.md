@@ -19,3 +19,7 @@ $ ansible-playbook -i inventory.txt roles/apt.yml
 To confirm it work go to DHCP1/DHCP2 (They are a Ubuntu hosts) and run `ifconfig`:
 
 ![image](https://user-images.githubusercontent.com/90108325/204675724-907ae95b-edb1-4b5d-b243-069295f78ec3.png)
+
+# TEST
+
+Test Video can be found [here](https://drive.google.com/file/d/1tCW4LA_SWOeLS0lpkw9HbKZPtNPvN7dd/view?usp=sharing)
