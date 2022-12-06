@@ -31,3 +31,8 @@ Open `Group Policy Management`, and create a new `GPO` under `apt.local`, then e
 Then in the main menu of the `Group Policy Management` go to the `Security Filtering` and add only the Groups, Machine accounts or users you want that GPO to apply to:
 
 ![image](https://user-images.githubusercontent.com/90108325/205524185-d3fbb681-20ef-4f9c-9416-7a7c9126480c.png)
+
+
+# TEST
+
+Test Video can be found [here](https://drive.google.com/file/d/1tCW4LA_SWOeLS0lpkw9HbKZPtNPvN7dd/view?usp=sharing)
